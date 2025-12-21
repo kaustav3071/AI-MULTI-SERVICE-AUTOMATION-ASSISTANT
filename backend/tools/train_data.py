@@ -52,6 +52,8 @@ TRAIN_DATABASE = [
     {"train_no": "19022", "name": "Gujarat Express", "source": "Vadodara", "destination": "Ahmedabad", "departure": "11:30", "arrival": "13:00", "duration": "1h 30m", "price": 85},
     {"train_no": "12926", "name": "Paschim Express", "source": "Vadodara", "destination": "Ahmedabad", "departure": "19:25", "arrival": "21:00", "duration": "1h 35m", "price": 90},
     {"train_no": "12967", "name": "Vadodara Express", "source": "Vadodara", "destination": "Mumbai", "departure": "23:20", "arrival": "07:45", "duration": "8h 25m", "price": 350},
+    {"train_no": "12977", "name": "Vadodara Surat Express", "source": "Vadodara", "destination": "Surat", "departure": "07:15", "arrival": "09:30", "duration": "2h 15m", "price": 120},
+    {"train_no": "12979", "name": "Surat Local", "source": "Vadodara", "destination": "Surat", "departure": "14:45", "arrival": "16:55", "duration": "2h 10m", "price": 110},
     {"train_no": "12969", "name": "Jaipur Express", "source": "Vadodara", "destination": "Jaipur", "departure": "22:15", "arrival": "10:30", "duration": "12h 15m", "price": 580},
     {"train_no": "12971", "name": "Vadodara Howrah", "source": "Vadodara", "destination": "Howrah", "departure": "16:55", "arrival": "04:40", "duration": "35h 45m", "price": 1050},
     
@@ -98,6 +100,9 @@ TRAIN_DATABASE = [
     {"train_no": "12505", "name": "Northeast Express", "source": "Kolkata", "destination": "Guwahati", "departure": "15:50", "arrival": "14:30", "duration": "22h 40m", "price": 850},
     {"train_no": "12301", "name": "Howrah Rajdhani", "source": "Kolkata", "destination": "Delhi", "departure": "17:00", "arrival": "09:55", "duration": "16h 55m", "price": 1650},
     {"train_no": "12809", "name": "Howrah Mail", "source": "Kolkata", "destination": "Mumbai", "departure": "22:25", "arrival": "06:15", "duration": "31h 50m", "price": 1050},
+    {"train_no": "12810", "name": "Howrah Mumbai Mail", "source": "Howrah", "destination": "Mumbai", "departure": "22:20", "arrival": "06:10", "duration": "31h 50m", "price": 1050},
+    {"train_no": "12811", "name": "Howrah Mumbai Express", "source": "Howrah", "destination": "Mumbai", "departure": "11:55", "arrival": "21:45", "duration": "33h 50m", "price": 980},
+    {"train_no": "12812", "name": "Howrah Rajdhani", "source": "Howrah", "destination": "Delhi", "departure": "16:50", "arrival": "09:50", "duration": "17h 0m", "price": 1650},
     
     # Hyderabad Routes
     {"train_no": "12702", "name": "Hussain Sagar", "source": "Hyderabad", "destination": "Pune", "departure": "17:15", "arrival": "06:30", "duration": "13h 15m", "price": 620},

@@ -29,6 +29,7 @@ init_db()
 from routes.auth_routes import auth_bp
 from routes.chat_routes import chat_bp
 from routes.contact_routes import contact_bp, init_mail
+from routes.kaustav_routes import kaustav_bp
 
 # Initialize mail in contact routes
 init_mail(mail)
@@ -36,6 +37,7 @@ init_mail(mail)
 app.register_blueprint(auth_bp)
 app.register_blueprint(chat_bp)
 app.register_blueprint(contact_bp)
+app.register_blueprint(kaustav_bp)
 
 if __name__ == '__main__':
     app.run(debug=True)

@@ -43,6 +43,12 @@ const Welcome = () => {
                                     >
                                         Go to Chat
                                     </Link>
+                                    <Link
+                                        to="/kaustav-ai"
+                                        className="px-4 py-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium rounded-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-md hover:shadow-lg"
+                                    >
+                                        🤖 Kaustav AI
+                                    </Link>
                                     <button
                                         onClick={handleLogout}
                                         className="btn-secondary flex items-center space-x-2"
@@ -171,7 +177,7 @@ const ContactForm = () => {
         setLoading(true);
 
         try {
-            const response = await fetch(process.env.API_URL + '/contact', {
+            const response = await fetch((import.meta.env.VITE_API_URL || 'http://localhost:5000') + '/contact', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

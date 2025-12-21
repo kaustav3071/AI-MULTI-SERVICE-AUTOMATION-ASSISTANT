@@ -25,7 +25,7 @@ def calculate_tool(query: str) -> str:
     """
 
     import re
-    clean_expr = re.findall(r"[0-9\.\\+\\-\\*\\/\\(\\)\\s]+", query)
+    clean_expr = re.findall(r"[0-9\.\+\-\*\/\(\)\s]+", query)
 
     if not clean_expr:
         return "Invalid math expression."

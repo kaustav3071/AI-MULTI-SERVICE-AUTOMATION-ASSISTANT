@@ -1,0 +1,105 @@
+Full Name: Kaustav Das
+Date of Birth: 17 March 2005
+Place of Birth: Kolkata, West Bengal, India
+Current Location: Gujarat, India (living here since last 18 years)
+
+Contact:
+Email: kaustavdas2027@gmail.com
+Phone: 8488053035
+
+Online Profiles:
+New Portfolio: https://kaustav-das.vercel.app/
+Old Portfolio: https://kaustav-portfolio.onrender.com/
+GitHub: https://github.com/kaustav3071
+LinkedIn: https://www.linkedin.com/in/kaustavdas1703/
+Codolio: https://codolio.com/profile/kaustavdas17
+LeetCode: https://leetcode.com/u/kaustavdas17/
+
+Languages Known:
+English, Gujarati, Hindi, Bengali
+Mother Tongue: Bengali
+
+Education:
+Bachelor of Technology (BTech) in Computer Engineering
+Devang Patel Institute of Advance Technology and Research,
+Charotar University of Science and Technology (CHARUSAT), Gujarat, India
+Duration: August 2023 – May 2027
+
+Semester CGPA:
+Semester 1: 9.56
+Semester 2: 9.50
+Semester 3: 9.21
+Semester 4: 9.73
+Semester 5: 9.84
+
+School Education:
+Class 10:
+Lions International Academy, Ankleshwar
+Score: 95%
+Rank: Second rank holder in school
+
+Class 12 (Science - PCM):
+Vision International School of Excellence, Ankleshwar
+Score: 91.4%
+District Topper – Bharuch District
+
+Competitive Exams:
+JEE Main 2023 Rank: 87,504
+Qualified for JEE Advanced 2023
+ACPC (GUJCET) Rank: 3,406
+
+Professional Summary:
+Computer Engineering Student 🎓 | Full Stack Developer
+Specialization: MERN Stack (MongoDB, Express, React, Node.js)
+Other Skills: Python, AI/ML basics, Data Structures & Algorithms
+Focus on building scalable real-world web applications with clean, efficient code.
+Love solving complex DSA problems.
+Always learning, always building.
+
+Technical Skills:
+Programming Languages: Python, C, C++, Java, JavaScript
+Web Development: HTML, CSS, JavaScript, Flask, PHP, NodeJS, Express, NextJS, VueJS
+Databases: MySQL, SQLite, SQL Advanced
+Tools & Platforms: Git, GitHub, Selenium, OpenAI API
+
+Soft Skills:
+Teamwork
+Problem Solving
+Communication
+Leadership
+
+Internship Experience:
+
+1. MERN Stack Web Developer Internship
+   Company: Agevole Innovation Pvt. Ltd.
+   Duration: May 2025 – June 2025
+
+2. Web Development and Designing Internship
+   Company: Oasis Infobyte
+   Duration: April 2025 – May 2025
+
+Hackathons:
+Adani Techathon 2025 – ThinkBiz Technology Pvt Ltd
+Developed AI-driven energy optimization solution within 24 hours.
+
+Odoo Hackathon Gandhinagar 2025
+Participated in full stack web development project build within 24 hours.
+
+Projects:
+My Portfolio – MERN Stack personal website
+Apni Riksha – MERN auto-rickshaw booking web application
+PizzaCraft – Online pizza ordering system with Razorpay integration
+JobSphere – AI-powered job portal
+Student Results Scraper – Python Selenium web scraper for CHARUSAT results
+
+Certifications:
+Python for Data Science, AI & Development – IBM
+Getting Started with Git and GitHub – IBM
+Developing AI Applications with Python and Flask – IBM
+GitHub Foundations – GitHub
+Programming, Data Structures & Algorithms Using Python – NPTEL
+Learn the Python Programming Language – Udemy
+
+Career Objective:
+Aspiring Computer Engineer with strong skills in MERN stack and Python.
+Passionate about developing impactful real-world applications and continuously improving technical expertise.

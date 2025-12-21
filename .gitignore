@@ -34,6 +34,7 @@ ENV/
 env/
 
 # Flask/Django
+db/
 instance/
 .webassets-cache
 *.db

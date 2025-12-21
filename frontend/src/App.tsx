@@ -5,6 +5,7 @@ import Welcome from './pages/Welcome';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Chat from './pages/Chat';
+import KaustavChat from './pages/KaustavChat';
 
 function App() {
   return (
@@ -19,6 +20,14 @@ function App() {
             element={
               <ProtectedRoute>
                 <Chat />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/kaustav-ai"
+            element={
+              <ProtectedRoute>
+                <KaustavChat />
               </ProtectedRoute>
             }
           />

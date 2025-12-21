@@ -132,6 +132,12 @@ const Chat = () => {
                                 <p className="text-gray-900 font-medium">{user?.name}</p>
                                 <p className="text-gray-600 text-sm">{user?.email}</p>
                             </div>
+                            <Link
+                                to="/kaustav-ai"
+                                className="px-4 py-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium rounded-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-md hover:shadow-lg"
+                            >
+                                🤖 Kaustav AI
+                            </Link>
                             <button
                                 onClick={handleLogout}
                                 className="btn-secondary flex items-center space-x-2"
@@ -166,8 +172,8 @@ const Chat = () => {
                                 >
                                     <div
                                         className={`max-w-[70%] rounded-lg p-4 ${message.role === 'user'
-                                                ? 'bg-indigo-600 text-white'
-                                                : 'bg-white border border-gray-200 text-gray-900'
+                                            ? 'bg-indigo-600 text-white'
+                                            : 'bg-white border border-gray-200 text-gray-900'
                                             }`}
                                     >
                                         <p className="whitespace-pre-wrap">{message.content}</p>
